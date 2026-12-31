@@ -1,0 +1,411 @@
+{
+  "utc": "2026-12-30T08:52:07.890Z",
+  "platform": "Windows 11 Home China 10.0.26100 x64",
+  "node": "v24.16.0",
+  "browser": "Chromium 151.0.7922.34",
+  "cpu": "Intel(R) Core(TM) i9-14900HX",
+  "reference": {
+    "all": [
+      {
+        "id": "p01",
+        "name": "市立历史博物馆",
+        "category": "博物馆",
+        "number": 1,
+        "coordinates": [
+          120.008,
+          30.0128
+        ],
+        "sx": 80,
+        "sy": 60
+      },
+      {
+        "id": "p02",
+        "name": "青禾花园",
+        "category": "公园",
+        "number": 2,
+        "coordinates": [
+          120.0162,
+          30.0143
+        ],
+        "sx": 162,
+        "sy": 45
+      },
+      {
+        "id": "p03",
+        "name": "旧城钟楼",
+        "category": "古迹",
+        "number": 3,
+        "coordinates": [
+          120.0212,
+          30.0133
+        ],
+        "sx": 212,
+        "sy": 55
+      },
+      {
+        "id": "p04",
+        "name": "澄河艺术博物馆",
+        "category": "博物馆",
+        "number": 4,
+        "coordinates": [
+          120.0293,
+          30.0115
+        ],
+        "sx": 293,
+        "sy": 73
+      },
+      {
+        "id": "p05",
+        "name": "榆荫公园",
+        "category": "公园",
+        "number": 5,
+        "coordinates": [
+          120.0037,
+          30.0069
+        ],
+        "sx": 37,
+        "sy": 119
+      },
+      {
+        "id": "p06",
+        "name": "南市老街",
+        "category": "街区",
+        "number": 6,
+        "coordinates": [
+          120.013,
+          30.0068
+        ],
+        "sx": 130,
+        "sy": 120
+      },
+      {
+        "id": "p07",
+        "name": "望桥书院",
+        "category": "古迹",
+        "number": 7,
+        "coordinates": [
+          120.0184,
+          30.0089
+        ],
+        "sx": 184,
+        "sy": 99
+      },
+      {
+        "id": "p08",
+        "name": "城市建筑博物馆",
+        "category": "博物馆",
+        "number": 8,
+        "coordinates": [
+          120.0241,
+          30.0037
+        ],
+        "sx": 241,
+        "sy": 151
+      },
+      {
+        "id": "p09",
+        "name": "河畔公园",
+        "category": "公园",
+        "number": 9,
+        "coordinates": [
+          120.0311,
+          30.0052
+        ],
+        "sx": 311,
+        "sy": 136
+      },
+      {
+        "id": "p10",
+        "name": "小南剧场",
+        "category": "剧场",
+        "number": 10,
+        "coordinates": [
+          120.0118,
+          30.0027
+        ],
+        "sx": 118,
+        "sy": 161
+      }
+    ],
+    "museum": [
+      {
+        "id": "p01",
+        "name": "市立历史博物馆",
+        "category": "博物馆",
+        "number": 1,
+        "coordinates": [
+          120.008,
+          30.0128
+        ],
+        "sx": 80,
+        "sy": 60
+      },
+      {
+        "id": "p04",
+        "name": "澄河艺术博物馆",
+        "category": "博物馆",
+        "number": 4,
+        "coordinates": [
+          120.0293,
+          30.0115
+        ],
+        "sx": 293,
+        "sy": 73
+      },
+      {
+        "id": "p08",
+        "name": "城市建筑博物馆",
+        "category": "博物馆",
+        "number": 8,
+        "coordinates": [
+          120.0241,
+          30.0037
+        ],
+        "sx": 241,
+        "sy": 151
+      }
+    ]
+  },
+  "sites": {
+    "offline": {
+      "cases": [
+        {
+          "size": [
+            400,
+            540
+          ],
+          "intent": "all",
+          "count": 10,
+          "ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            400,
+            540
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "all",
+          "count": 10,
+          "ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10"
+          ],
+          "overflow": []
+        }
+      ],
+      "replayMs": [
+        83.8,
+        71.2,
+        73.7,
+        72.2,
+        77.9
+      ],
+      "actions": [
+        "museum",
+        "all",
+        "museum",
+        "all",
+        "museum",
+        "all"
+      ],
+      "externalRequests": [],
+      "recording": "仅 localhost",
+      "requests": [],
+      "offlineProbe": "ERR_INTERNET_DISCONNECTED",
+      "list": {
+        "scrollWidth": 368,
+        "scrollHeight": 385,
+        "clientWidth": 368,
+        "clientHeight": 154,
+        "end": 231
+      },
+      "trace400": {
+        "scrollWidth": 400,
+        "scrollHeight": 1259,
+        "clientWidth": 400,
+        "clientHeight": 154,
+        "end": 1105
+      },
+      "trace480": {
+        "scrollWidth": 480,
+        "scrollHeight": 1023,
+        "clientWidth": 480,
+        "clientHeight": 197,
+        "end": 826
+      },
+      "sameSurface": true,
+      "medianMs": 73.7
+    },
+    "localhost": {
+      "cases": [
+        {
+          "size": [
+            400,
+            540
+          ],
+          "intent": "all",
+          "count": 10,
+          "ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            400,
+            540
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "all",
+          "count": 10,
+          "ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10"
+          ],
+          "overflow": []
+        }
+      ],
+      "replayMs": [
+        85.2,
+        82,
+        82.4,
+        81.3,
+        81.4
+      ],
+      "actions": [
+        "museum",
+        "all",
+        "museum",
+        "all",
+        "museum",
+        "all"
+      ],
+      "externalRequests": [],
+      "recording": "模拟麦克风，手动停止，浏览器播放并自然结束，无密钥，结果保留",
+      "requests": [
+        "GET /",
+        "GET /api/status",
+        "POST /api/text",
+        "GET /api/status"
+      ],
+      "list": {
+        "scrollWidth": 368,
+        "scrollHeight": 385,
+        "clientWidth": 368,
+        "clientHeight": 154,
+        "end": 231
+      },
+      "trace400": {
+        "scrollWidth": 400,
+        "scrollHeight": 1299,
+        "clientWidth": 400,
+        "clientHeight": 154,
+        "end": 1145
+      },
+      "trace480": {
+        "scrollWidth": 480,
+        "scrollHeight": 1063,
+        "clientWidth": 480,
+        "clientHeight": 197,
+        "end": 866
+      },
+      "sameSurface": true,
+      "medianMs": 82
+    }
+  },
+  "realText": "未实测",
+  "realVoice": "未实测",
+  "realSTT": "未实测",
+  "simulation": "模拟供应商响应，仅验证文本与录音流程、时序、错误保护，不计为真实调用"
+}

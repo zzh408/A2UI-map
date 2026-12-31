@@ -1,0 +1,276 @@
+{
+  "registered": [
+    "Column",
+    "Row",
+    "Button",
+    "Text",
+    "List",
+    "PointMap",
+    "PlaceRow",
+    "PlaceCount"
+  ],
+  "messages": [
+    {
+      "version": "1.0",
+      "createSurface": {
+        "surfaceId": "downtown-walk",
+        "catalogId": "https://localhost/catalogs/downtown/v1"
+      }
+    },
+    {
+      "version": "1.0",
+      "updateComponents": {
+        "surfaceId": "downtown-walk",
+        "components": [
+          {
+            "id": "root",
+            "component": "Column",
+            "children": [
+              "map",
+              "tools",
+              "list"
+            ],
+            "align": "stretch"
+          },
+          {
+            "id": "map",
+            "component": "PointMap",
+            "places": {
+              "@path": "/places"
+            }
+          },
+          {
+            "id": "tools",
+            "component": "Row",
+            "children": [
+              "count",
+              "filter"
+            ],
+            "align": "center",
+            "justify": "spaceBetween"
+          },
+          {
+            "id": "count",
+            "component": "PlaceCount",
+            "count": {
+              "@path": "/count"
+            },
+            "intent": {
+              "@path": "/intent"
+            }
+          },
+          {
+            "id": "filter",
+            "component": "Button",
+            "child": "label",
+            "action": {
+              "event": {
+                "name": "filterPlaces",
+                "context": {
+                  "intent": {
+                    "@path": "/next"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "label",
+            "component": "Text",
+            "text": {
+              "@path": "/label"
+            },
+            "variant": "caption"
+          },
+          {
+            "id": "list",
+            "component": "List",
+            "children": {
+              "componentId": "place",
+              "path": "/places"
+            }
+          },
+          {
+            "id": "place",
+            "component": "PlaceRow",
+            "place": {
+              "@path": "."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "version": "1.0",
+      "updateDataModel": {
+        "surfaceId": "downtown-walk",
+        "path": "/",
+        "value": {
+          "intent": "all",
+          "places": [
+            {
+              "id": "p01",
+              "name": "市立历史博物馆",
+              "category": "博物馆",
+              "coordinates": [
+                120.008,
+                30.0128
+              ],
+              "number": 1
+            },
+            {
+              "id": "p02",
+              "name": "青禾花园",
+              "category": "公园",
+              "coordinates": [
+                120.0162,
+                30.0143
+              ],
+              "number": 2
+            },
+            {
+              "id": "p03",
+              "name": "旧城钟楼",
+              "category": "古迹",
+              "coordinates": [
+                120.0212,
+                30.0133
+              ],
+              "number": 3
+            },
+            {
+              "id": "p04",
+              "name": "澄河艺术博物馆",
+              "category": "博物馆",
+              "coordinates": [
+                120.0293,
+                30.0115
+              ],
+              "number": 4
+            },
+            {
+              "id": "p05",
+              "name": "榆荫公园",
+              "category": "公园",
+              "coordinates": [
+                120.0037,
+                30.0069
+              ],
+              "number": 5
+            },
+            {
+              "id": "p06",
+              "name": "南市老街",
+              "category": "街区",
+              "coordinates": [
+                120.013,
+                30.0068
+              ],
+              "number": 6
+            },
+            {
+              "id": "p07",
+              "name": "望桥书院",
+              "category": "古迹",
+              "coordinates": [
+                120.0184,
+                30.0089
+              ],
+              "number": 7
+            },
+            {
+              "id": "p08",
+              "name": "城市建筑博物馆",
+              "category": "博物馆",
+              "coordinates": [
+                120.0241,
+                30.0037
+              ],
+              "number": 8
+            },
+            {
+              "id": "p09",
+              "name": "河畔公园",
+              "category": "公园",
+              "coordinates": [
+                120.0311,
+                30.0052
+              ],
+              "number": 9
+            },
+            {
+              "id": "p10",
+              "name": "小南剧场",
+              "category": "剧场",
+              "coordinates": [
+                120.0118,
+                30.0027
+              ],
+              "number": 10
+            }
+          ],
+          "count": 10,
+          "next": "museum",
+          "label": "只看博物馆"
+        }
+      }
+    },
+    {
+      "version": "1.0",
+      "action": {
+        "name": "filterPlaces",
+        "surfaceId": "downtown-walk",
+        "sourceComponentId": "filter",
+        "timestamp": "2026-12-30T08:52:11.677Z",
+        "context": {
+          "intent": "museum"
+        }
+      }
+    },
+    {
+      "version": "1.0",
+      "updateDataModel": {
+        "surfaceId": "downtown-walk",
+        "path": "/",
+        "value": {
+          "intent": "museum",
+          "places": [
+            {
+              "id": "p01",
+              "name": "市立历史博物馆",
+              "category": "博物馆",
+              "coordinates": [
+                120.008,
+                30.0128
+              ],
+              "number": 1
+            },
+            {
+              "id": "p04",
+              "name": "澄河艺术博物馆",
+              "category": "博物馆",
+              "coordinates": [
+                120.0293,
+                30.0115
+              ],
+              "number": 4
+            },
+            {
+              "id": "p08",
+              "name": "城市建筑博物馆",
+              "category": "博物馆",
+              "coordinates": [
+                120.0241,
+                30.0037
+              ],
+              "number": 8
+            }
+          ],
+          "count": 3,
+          "next": "all",
+          "label": "显示全部景点"
+        }
+      }
+    }
+  ]
+}

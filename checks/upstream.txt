@@ -1,0 +1,3 @@
+https://github.com/a2ui-project/labs/tree/5bcbc3ac8b034f2d58dc56d5f6b97132dc44acea/samples/travel-a2ui
+React sample with .venv, uvicorn. Windows install excludes uvloop only.
+See README.md for commands. No user credentials.

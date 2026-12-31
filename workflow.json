@@ -1,0 +1,100 @@
+{
+  "upstream": {
+    "deps": [],
+    "inputs": [
+      "tools/travel.mjs",
+      "checks/upstream.txt"
+    ],
+    "outputs": [
+      "checks/travel.json",
+      "output/playwright/travel.png"
+    ],
+    "report": "checks/travel-check.json"
+  },
+  "map": {
+    "deps": [
+      "upstream"
+    ],
+    "inputs": [
+      "data/downtown.geojson",
+      "src/app.jsx",
+      "src/catalog.jsx",
+      "src/protocol.mjs",
+      "src/style.css",
+      "src/voice.jsx",
+      "tools/build.mjs",
+      "server.mjs",
+      "providers.mjs",
+      "package.json",
+      "package-lock.json",
+      ".env.example",
+      "start.cmd",
+      "tests/browser.mjs",
+      "tests/server.mjs",
+      "tests/live.mjs",
+      "tests/voice-live.mjs",
+      "tests/speech.mjs",
+      "tests/duplex-live.mjs",
+      "transport.mjs",
+      "windows-speech.mjs",
+      "tools/windows-speech.ps1",
+      "tools/catalog.mjs",
+      "tests/helpers.mjs",
+      "tests/transport.mjs",
+      "tests/schema.py",
+      "realtime/config.mjs",
+      "realtime/native.mjs",
+      "realtime/bridge.mjs",
+      "realtime/segments.mjs",
+      "src/audio.mjs",
+      "src/opus.mjs",
+      "src/capture.worklet.js",
+      "src/realtime.jsx",
+      "tests/realtime.mjs",
+      "tests/duplex.mjs"
+    ],
+    "outputs": [
+      "a2ui-map-offline.html",
+      "web.html",
+      "THIRD-PARTY.txt",
+      "data/catalog.json",
+      "checks/wire.json",
+      "checks/browser.json",
+      "output/playwright/localhost-400-all.png",
+      "output/playwright/localhost-400-museum.png",
+      "output/playwright/localhost-480-all.png",
+      "output/playwright/localhost-480-museum.png",
+      "output/playwright/localhost-messages.png",
+      "output/playwright/offline-400-all.png",
+      "output/playwright/offline-400-museum.png",
+      "output/playwright/offline-480-all.png",
+      "output/playwright/offline-480-museum.png",
+      "output/playwright/offline-messages.png",
+      "output/playwright/localhost-mic.png",
+      "vendor/ws.cjs",
+      "checks/duplex.json",
+      "output/playwright/duplex-400.png",
+      "output/playwright/duplex-480.png"
+    ],
+    "report": "checks/map-check.json"
+  },
+  "delivery": {
+    "deps": [
+      "map"
+    ],
+    "inputs": [
+      "README.md",
+      "验收记录.md",
+      "checks/latency.json",
+      "tools/package.py",
+      "tests/portable.mjs",
+      ".gitignore",
+      "workflow.json",
+      "实时语音配置.md"
+    ],
+    "outputs": [
+      "A2UI-Map-Windows.zip"
+    ],
+    "report": "checks/delivery-check.json"
+  }
+}

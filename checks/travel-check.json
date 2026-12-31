@@ -1,0 +1,14 @@
+{
+  "input_hash": "c310f054307df8872230584bcede3a63a6d5bde0a478f8c56a6aadc572bd925d",
+  "outputs": {
+    "checks/travel.json": "eb3433f2e85792a9ef5f88644a62914b22b272fc158f10bf29d0aff1ee6920e9",
+    "output/playwright/travel.png": "d17270bb59e631f5dab89dcf2b973a3cffd66be8b2ddcac63f9784f349c2d38b"
+  },
+  "version": "3.5",
+  "stage": "upstream",
+  "status": "PASS",
+  "checks": [
+    "npm ci and npm run build: built upstream Travel React",
+    "node tools/travel.mjs --verify: Chromium 151, sample trip, 7 feed and 1 side surfaces, no key gate, no turns yet, image width 1350"
+  ]
+}

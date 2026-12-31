@@ -1,0 +1,386 @@
+{
+  "dateLocal": "2026-12-30",
+  "timeZone": "UTC+8",
+  "version": "1.2.0",
+  "testHost": "Windows 11 Home China 10.0.26100 x64, i9-14900HX, Node 24.16.0, Playwright 1.62.1 Chromium 151.0.7922.34",
+  "scope": "Manual and duplex use Windows synthesized Mandarin as browser mic input. Real configured API calls, same A2UI surface. No recorded user speech. Values in ms. Physical microphone, acoustic speaker output, Qwen/OpenAI cloud untested.",
+  "targetMsExclusive": 2000,
+  "mapEnd": "Two successful frame checks of markers, list, count and hit-testable control. Duplex observer waits for measured revision and independently checks map.",
+  "text": {
+    "model": "deepseek-flash",
+    "start": "submit click",
+    "columns": [
+      "intent",
+      "model",
+      "render",
+      "total"
+    ],
+    "baseline": [
+      [
+        "all",
+        1698.2,
+        7.4,
+        1711.5
+      ],
+      [
+        "museum",
+        715.9,
+        20,
+        744.1
+      ]
+    ],
+    "accelerated": [
+      [
+        "all",
+        1450.9,
+        6.3,
+        1464.2
+      ],
+      [
+        "museum",
+        701.2,
+        18.8,
+        726.8
+      ]
+    ],
+    "final": [
+      [
+        "all",
+        1495.7,
+        8.1,
+        1512.5
+      ],
+      [
+        "museum",
+        688.9,
+        4.7,
+        697.3
+      ]
+    ]
+  },
+  "manual": {
+    "model": "deepseek-flash",
+    "start": "manual stop click",
+    "columns": [
+      "intent",
+      "pack",
+      "uploadEvent",
+      "recognition",
+      "model",
+      "render",
+      "total"
+    ],
+    "transcriptsMatched": true,
+    "baselineDeepSeekWav": [
+      [
+        "museum",
+        29.8,
+        106.9,
+        2089.1,
+        862.3,
+        20.1,
+        3012.8
+      ],
+      [
+        "all",
+        33.3,
+        101.2,
+        1345,
+        829.5,
+        27.2,
+        2245.7
+      ]
+    ],
+    "preconnectedDeepSeekWav": [
+      [
+        "museum",
+        27.6,
+        116.1,
+        1349.2,
+        871.1,
+        21.2,
+        2278.4
+      ],
+      [
+        "all",
+        54.9,
+        112.2,
+        1405.5,
+        980,
+        24,
+        2476.9
+      ]
+    ],
+    "cloudDeepSeekOgg": [
+      [
+        "museum",
+        46.8,
+        108.5,
+        743.9,
+        829.2,
+        17.5,
+        1647.5
+      ],
+      [
+        "all",
+        64.9,
+        114.2,
+        710.8,
+        780.7,
+        32.4,
+        1595.8
+      ]
+    ],
+    "windows": [
+      [
+        "museum",
+        28.6,
+        109.2,
+        255.1,
+        694.4,
+        22.8,
+        1010.9
+      ],
+      [
+        "all",
+        30.9,
+        115.3,
+        194.6,
+        746.8,
+        33,
+        1013
+      ]
+    ],
+    "finalWindows": [
+      [
+        "museum",
+        31.4,
+        105.9,
+        236.3,
+        666.4,
+        22.2,
+        964.3
+      ],
+      [
+        "all",
+        28.9,
+        105.2,
+        205.2,
+        813.8,
+        23.9,
+        1079.1
+      ]
+    ]
+  },
+  "duplex": {
+    "start": "Scheduled last voiced sample of fixed browser input, |amplitude| >= 0.005; includes capture, silence wait, recognition or native tool and rendering. Voiced time estimates non-silent Web Audio playback, not acoustic output.",
+    "columns": [
+      "intent",
+      "settle",
+      "stt",
+      "model",
+      "result",
+      "available",
+      "firstAudio",
+      "voiced",
+      "count"
+    ],
+    "sessions": [
+      {
+        "route": "MiniCPM-o-5.5",
+        "phase": "baseline",
+        "connect": 3167,
+        "bargeStopped": true,
+        "rows": [
+          [
+            "museum",
+            553,
+            null,
+            null,
+            1348,
+            1381,
+            2539,
+            3050,
+            3
+          ],
+          [
+            "all",
+            535,
+            null,
+            null,
+            2271,
+            2301,
+            4439,
+            4757,
+            10
+          ]
+        ]
+      },
+      {
+        "route": "MiniCPM-o-5.5",
+        "phase": "preconnect",
+        "explicitPreconnectWait": 2209,
+        "connect": 1184,
+        "bargeStopped": true,
+        "rows": [
+          [
+            "museum",
+            null,
+            null,
+            null,
+            2008,
+            2040,
+            3583,
+            3911,
+            3
+          ],
+          [
+            "all",
+            null,
+            null,
+            null,
+            2859,
+            2885,
+            3989,
+            4541,
+            10
+          ]
+        ]
+      },
+      {
+        "route": "Windows + deepseek-flash",
+        "phase": "first",
+        "connect": 163,
+        "bargeStopped": true,
+        "framesDuringPlayback": 42,
+        "released": true,
+        "rows": [
+          [
+            "museum",
+            303,
+            282,
+            748,
+            1334,
+            1352,
+            1388,
+            1575,
+            3
+          ],
+          [
+            "all",
+            255,
+            257,
+            793,
+            1306,
+            1343,
+            1331,
+            1517,
+            10
+          ]
+        ]
+      },
+      {
+        "route": "MiniCPM-o-5.5",
+        "phase": "compression and trim",
+        "explicitPreconnectWait": 2205,
+        "connect": 1241,
+        "bargeStopped": false,
+        "framesDuringPlayback": 36,
+        "released": true,
+        "note": "Second turn scheduled 350 ms after voiced event; no stop observed before ending. Both maps passed. Interruption assertion failed.",
+        "rows": [
+          [
+            "museum",
+            525,
+            null,
+            null,
+            1688,
+            1715,
+            2690,
+            2754,
+            3
+          ],
+          [
+            "all",
+            536,
+            null,
+            null,
+            3277,
+            3296,
+            3633,
+            3684,
+            10
+          ]
+        ]
+      },
+      {
+        "route": "Windows + deepseek-flash",
+        "phase": "final",
+        "connect": 142,
+        "bargeStopped": true,
+        "framesDuringPlayback": 34,
+        "released": true,
+        "exit": 0,
+        "rows": [
+          [
+            "museum",
+            320,
+            241,
+            718,
+            1279,
+            1300,
+            1320,
+            1375,
+            3
+          ],
+          [
+            "all",
+            282,
+            272,
+            749,
+            1304,
+            1338,
+            1324,
+            1379,
+            10
+          ]
+        ]
+      },
+      {
+        "route": "MiniCPM-o-5.5",
+        "phase": "final",
+        "explicitPreconnectWait": 2212,
+        "connect": 1273,
+        "bargeStopped": true,
+        "framesDuringPlayback": 30,
+        "released": true,
+        "exit": 3,
+        "note": "Second turn scheduled 60 ms after voiced event. Both map checks and barge-in passed. Both voiced times over budget.",
+        "rows": [
+          [
+            "museum",
+            529,
+            null,
+            null,
+            988,
+            1004,
+            2378,
+            2430,
+            3
+          ],
+          [
+            "all",
+            522,
+            null,
+            null,
+            1570,
+            1593,
+            1884,
+            2095,
+            10
+          ]
+        ]
+      }
+    ]
+  }
+}

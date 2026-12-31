@@ -1,0 +1,11 @@
+.official-labs/
+node_modules/
+.env
+.env.*
+!.env.example
+.workflow-v35/
+*.log
+*.zip
+output/lock-rebuild/
+output/*-before.json
+output/before-duplex-*/

@@ -1,0 +1,34 @@
+{
+  "input_hash": "356ce8af80de56d211d30349482e71b0a706588068f167c79d36c026764ddc23",
+  "outputs": {
+    "a2ui-map-offline.html": "7c4dec0ef26400149beb34307067b6f15bb9b514776e89a51a7572bd90da71e0",
+    "web.html": "475aec35f5c61cae9f02a1997396329344b06f16a56af52be58ee08c71c87bf8",
+    "THIRD-PARTY.txt": "fba7e39eae7fd7d6478ea0d10f5e3a2baaad0af00fec8542763221a04ea04c03",
+    "data/catalog.json": "cf620dfa633df8f99a2cf273493607a8ff5bca4a6645aff8099e235c80aa2b0e",
+    "checks/wire.json": "eaab6a2b0090a92efafaa2823dd268899855f67372fec9815c65567e57567bf7",
+    "checks/browser.json": "060cd19771dbd706e0dd44d4608bb003acdbbe294f264b83cabcb8f3d61878c4",
+    "output/playwright/localhost-400-all.png": "0b490322c41103333159a970a03aea65053eaef16270633a46656f970ef957f1",
+    "output/playwright/localhost-400-museum.png": "d5b50e07300aa923f44e9886c164ee4ed0b60130fab1ef564c5dbcffc733fc4a",
+    "output/playwright/localhost-480-all.png": "8184cbe83048086742b5fbe8d6140cc458cefddbc14253defa10f742544f3645",
+    "output/playwright/localhost-480-museum.png": "a7d47ba77e199d526552664212b7e5a938ddf359d0d94c218c8db60f72a5b9f9",
+    "output/playwright/localhost-messages.png": "014ee2c381e073be7f9e87d1d73acb0b5eba664ddca68d33ee2f67f123208fff",
+    "output/playwright/offline-400-all.png": "3e83ee4b3708ac4801fca2d2ab4f259b0e767c86ddab9ca3dd75ca53e04032cc",
+    "output/playwright/offline-400-museum.png": "a639f4552bc72a3bd67eb709d955fb775d41b79281bedc22a45bdc752df4d21c",
+    "output/playwright/offline-480-all.png": "78f5f859bbf584b6e05c99dc663efe40b3dee2fef5fccb1e35df605b336772c6",
+    "output/playwright/offline-480-museum.png": "d1d921d9b71608e5431a7348ef0ba1dcd574bfd6db89fce7d16cf3ce484e8397",
+    "output/playwright/offline-messages.png": "772046c209dbe3a5c1a60b2769f2cd2ff02c852213e9cffedd3011ab9b8a5d51",
+    "output/playwright/localhost-mic.png": "38639a0a5af73a06b7ad02154b76cc206d006c9a188013aab498243dda03bf24",
+    "vendor/ws.cjs": "cb12ed0179fc8827bb7d75d0959bafaf3e5b039cc0df74cfa3b2f6f500465592",
+    "checks/duplex.json": "861e7d7ac15902ebeb89363be08a74b68950134911c84e365460774eff434a8a",
+    "output/playwright/duplex-400.png": "5929d7c915abc07becdd35f36ac97390d178fc62be19c834db88d3e7fbc06215",
+    "output/playwright/duplex-480.png": "7736676add2efe540ba4431a0b9a70e6616930ba96d27bfb6cfe5c6ac62b852a"
+  },
+  "version": "3.5",
+  "status": "PASS",
+  "stage": "map",
+  "checks": [
+    "npm run build, python tests/schema.py and npm test passed (24 backend/protocol cases).",
+    "Chromium, Edge, Chrome: offline and localhost replay, exact canvases, same surface, toggling speech mode, Ogg round trips, microphone fixtures and stale-response checks passed.",
+    "Real DeepSeek text, Windows-assisted manual and duplex runs passed the 2000 ms check. DeepSeek Ogg ASR passed both intents. Real MiniCPM duplex function and barge-in passed, but cloud playback exceeded 2000 ms. Physical microphone and speaker untested. See checks/latency.json for performance limits."
+  ]
+}

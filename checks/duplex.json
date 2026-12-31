@@ -1,0 +1,342 @@
+{
+  "utc": "2026-12-30T08:52:20.170Z",
+  "scope": "浏览器模拟麦克风与本机模拟供应商，仅验证协议和交互。没有真实云调用。",
+  "native": {
+    "qwen": {
+      "frameBytes": 1280,
+      "states": [
+        {
+          "size": [
+            400,
+            540
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "all",
+          "count": 10,
+          "ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "all",
+          "count": 10,
+          "ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "all",
+          "count": 10,
+          "ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10"
+          ],
+          "overflow": []
+        }
+      ],
+      "uplinkDuringPlayback": 5,
+      "hasNonzeroSamples": true,
+      "interruption": "VAD 起声打断，手动筛选取消旧响应",
+      "surfaceRetained": true,
+      "micReleased": true,
+      "websocketClosed": true
+    },
+    "minicpm": {
+      "frameBytes": 64000,
+      "states": [
+        {
+          "size": [
+            400,
+            540
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "all",
+          "count": 10,
+          "ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10"
+          ],
+          "overflow": []
+        }
+      ],
+      "uplinkDuringPlayback": 1,
+      "hasNonzeroSamples": true,
+      "interruption": "手动打断，忽略旧音频与迟到工具调用",
+      "surfaceRetained": true,
+      "micReleased": true,
+      "websocketClosed": true
+    },
+    "openai": {
+      "frameBytes": 1920,
+      "states": [
+        {
+          "size": [
+            400,
+            540
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "all",
+          "count": 10,
+          "ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "all",
+          "count": 10,
+          "ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "museum",
+          "count": 3,
+          "ids": [
+            "p01",
+            "p04",
+            "p08"
+          ],
+          "overflow": []
+        },
+        {
+          "size": [
+            480,
+            640
+          ],
+          "intent": "all",
+          "count": 10,
+          "ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10"
+          ],
+          "overflow": []
+        }
+      ],
+      "uplinkDuringPlayback": 5,
+      "hasNonzeroSamples": true,
+      "interruption": "VAD 起声打断，手动筛选取消旧响应",
+      "surfaceRetained": true,
+      "micReleased": true,
+      "websocketClosed": true
+    }
+  },
+  "physicalMic": "未实测",
+  "physicalSpeaker": "未实测",
+  "liveProviders": "未实测",
+  "realLatency": "未实测",
+  "browser": "Chromium 151.0.7922.34",
+  "modeSwitch": {
+    "sameSurface": true,
+    "sizes": [
+      400,
+      480
+    ],
+    "oggRoundTrip": true
+  },
+  "blank": "PASS",
+  "denied": "PASS",
+  "cancelled": "PASS",
+  "miniAutomatic": "PASS，受控音量升高打断、过期工具拒绝，后续新轮次恢复 10 处",
+  "deepseek": {
+    "mode": "分段语音，模拟 ASR / 意图 / 流式合成接口",
+    "calls": [
+      "asr",
+      "completions",
+      "asr",
+      "completions",
+      "tts",
+      "asr",
+      "completions",
+      "tts"
+    ],
+    "wavBytes": [
+      11702,
+      11564,
+      12844
+    ],
+    "inputFormat": "mono PCM16 16 kHz WAV",
+    "manualAndRealtimeSeparate": true,
+    "speechInterrupted": true,
+    "states": [
+      "museum",
+      "all",
+      "museum"
+    ],
+    "micReleased": true
+  }
+}

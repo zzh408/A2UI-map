@@ -1,0 +1,32 @@
+{
+  "name": "downtown-a2ui-map",
+  "private": true,
+  "version": "1.2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/server.mjs tests/realtime.mjs && node tests/browser.mjs && node tests/duplex.mjs",
+    "test:duplex": "node --test tests/realtime.mjs && node tests/duplex.mjs",
+    "test:live": "node tests/live.mjs",
+    "test:voice:live": "node tests/voice-live.mjs",
+    "test:duplex:live": "node tests/duplex-live.mjs"
+  },
+  "dependencies": {
+    "@a2ui/react": "0.15.0",
+    "@a2ui/web_core": "0.15.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "ws": "8.23.4"
+  },
+  "overrides": {
+    "@a2ui/web_core": "0.15.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3",
+    "playwright": "1.62.1"
+  }
+}

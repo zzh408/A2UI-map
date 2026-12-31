@@ -1,0 +1,11 @@
+{
+  "commit": "5bcbc3ac8b034f2d58dc56d5f6b97132dc44acea",
+  "browser": "151.0.7922.34",
+  "results": {
+    "sample": "Sample tripA recorded conversation with this agent, so you can see what it draws. Change anything below to carry on from it, or start your own.Start my own trip",
+    "gate": 0,
+    "chat": 7,
+    "side": 1,
+    "status": "a2ui-core + a2ui-travel · express · A2UI 1.0no turns yet"
+  }
+}
