@@ -120,4 +120,5 @@ $env:SAMPLE_TRIP='1'
 在另一个 PowerShell 窗口回到地图项目根目录执行 `node tools/travel.mjs`。首次实测结果见 [checks/travel.json](checks/travel.json) 和 [回放截图](output/playwright/travel.png)。上游的 markdown-it 0.2.2 声明旧的 web_core 范围，原样例的 npm ls 会提示该版本冲突，实际构建与回放通过。地图项目锁定的传递依赖 `@a2ui/markdown-it` 为 0.2.7，项目自身的 npm ls 通过。
 
 #   A 2 U I - m a p  
+ #   A 2 U I - m a p  
  
