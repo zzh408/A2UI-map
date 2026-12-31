@@ -4,10 +4,10 @@
 
 ## 打开方式
 
-| 用途 | 操作 | 需要什么 |
-| --- | --- | --- |
-| 无密钥回放 | 双击 [a2ui-map-offline.html](a2ui-map-offline.html)。可只复制这一个文件到别处 | 近期 Edge 或 Chrome。可断网 |
-| 正式版 | 解压完整目录，双击 [start.cmd](start.cmd)，保留命令行窗口。浏览器没有自动打开时访问 [本机页面](http://127.0.0.1:4319/) | [Node.js](https://nodejs.org/) 22.15 或更高版本并加入 PATH。本机验证用 24.16.0。预构建页面已附，无需 npm 安装、Python 或地图服务 |
+| 用途       | 操作                                                         | 需要什么                                                     |
+| ---------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| 无密钥回放 | 双击 [a2ui-map-offline.html](a2ui-map-offline.html)。可只复制这一个文件到别处 | 近期 Edge 或 Chrome。可断网                                  |
+| 正式版     | 解压完整目录，双击 [start.cmd](start.cmd)，保留命令行窗口。浏览器没有自动打开时访问 [本机页面](http://127.0.0.1:4319/) | [Node.js](https://nodejs.org/) 22.15 或更高版本并加入 PATH。本机验证用 24.16.0。预构建页面已附，无需 npm 安装、Python 或地图服务 |
 
 初次启动会从 [模板](.env.example) 复制出空密钥的 `.env`，已有文件会保留。服务只绑定 127.0.0.1。再次双击会复用本目录正在运行的新版服务。若另一目录或旧版本占用 4319，先关闭相应服务。PowerShell 中可执行 `.\start.cmd --no-open` 静默启动、`.\start.cmd --check` 检查配置、`.\start.cmd --stop` 停止本目录的服务。
 
@@ -25,11 +25,11 @@
 
 编辑项目根目录 `.env` 后保存。更换全双工设置时先结束对话，刷新页面，再重新连接。已经开始的会话保持原来的配置。首次使用先看[实时语音配置](实时语音配置.md)。在项目目录执行 `node server.mjs --check` 可离线检查必填项，不会显示密钥。
 
-| 路线 | 编辑 `.env` 中的选项 | 还要填写 |
-| --- | --- | --- |
-| MiniCPM-o 5.5 | `REALTIME_PROVIDER=minicpm`，模板默认 | `MODELBEST_API_KEY`，确认 `MINICPM_SITE` |
-| Qwen3.8-Omni-Flash-Realtime | `REALTIME_PROVIDER=qwen` | `DASHSCOPE_API_KEY` 和 `QWEN_WORKSPACE_ID`，确认 `QWEN_REGION` |
-| DeepSeek 连续录音 | `REALTIME_PROVIDER=deepseek` | `DEEPSEEK_API_KEY`，默认本机中文播报，可明确设置 `SEGMENT_TTS=deepseek` |
+| 路线                         | 编辑 `.env` 中的选项                                   | 还要填写                                                     |
+| ---------------------------- | ------------------------------------------------------ | ------------------------------------------------------------ |
+| MiniCPM-o 5.5                | `REALTIME_PROVIDER=minicpm`，模板默认                  | `MODELBEST_API_KEY`，确认 `MINICPM_SITE`                     |
+| Qwen3.8-Omni-Flash-Realtime  | `REALTIME_PROVIDER=qwen`                               | `DASHSCOPE_API_KEY` 和 `QWEN_WORKSPACE_ID`，确认 `QWEN_REGION` |
+| DeepSeek 连续录音            | `REALTIME_PROVIDER=deepseek`                           | `DEEPSEEK_API_KEY`，默认本机中文播报，可明确设置 `SEGMENT_TTS=deepseek` |
 | OpenAI Realtime 或自定义服务 | `REALTIME_PROVIDER=openai`、`compatible` 或 `pipeline` | 按[配置说明](实时语音配置.md)分别填写实时接口或转写和文本接口 |
 
 使用原生音频模型时，点右上 **全双工**，允许麦克风，看到「正在听」后说「显示市中心全部景点」。在回复还没播完时说「只看博物馆」，检查播报中断、10 处变成 3 处。麦克风持续采集。**打断** 仅停止当前回复，**结束对话** 释放麦克风并恢复原输入栏。右上尺寸切换和紫色筛选按钮在通话中也能使用。建议佩戴耳机。默认单次最多 300 秒。
@@ -40,17 +40,17 @@ DeepSeek 的 [ASR 接口](https://api-docs.deepseek.com/zh-cn/guides/asr/)接收
 
 在项目根目录用文本编辑器打开 `.env`。资源管理器中请显示文件扩展名，避免保存成 `.env.txt`。下表是手动录音和文本的独立配置。默认 OpenAI 的两项密钥需分别填写。选 `deepseek` 的项目共用 `DEEPSEEK_API_KEY`，无需再填该组的普通密钥。
 
-| 字段 | 模板默认值 | 用途 |
-| --- | --- | --- |
-| `MODEL_PROVIDER` | `openai` | 文本意图服务，也可设 `deepseek`、`gemini` 或 `compatible` |
-| `MODEL_NAME` | `gpt-6-luna` | 选择本账户有权调用、支持严格 JSON Schema 的 Chat Completions 模型 |
-| `MODEL_API_KEY` | 空 | 文本模型密钥 |
-| `MODEL_BASE_URL` | 空 | 仅在 `compatible` 时填写含版本前缀的基础地址，服务会追加 `/chat/completions` |
-| `MODEL_FORMAT` | `json_schema` | 兼容模型还可选 `json_object`。两种均由后端检查意图 |
-| `STT_PROVIDER` | `openai` | 文件转写服务，也可选 `deepseek` 或 `compatible` |
-| `STT_MODEL` | `gpt-transcribe` | 文件转写模型 |
-| `STT_API_KEY` | 空 | 转写密钥 |
-| `STT_BASE_URL` | 空 | 仅在 `compatible` 时填写，服务会追加 `/audio/transcriptions` |
+| 字段             | 模板默认值       | 用途                                                         |
+| ---------------- | ---------------- | ------------------------------------------------------------ |
+| `MODEL_PROVIDER` | `openai`         | 文本意图服务，也可设 `deepseek`、`gemini` 或 `compatible`    |
+| `MODEL_NAME`     | `gpt-6-luna`     | 选择本账户有权调用、支持严格 JSON Schema 的 Chat Completions 模型 |
+| `MODEL_API_KEY`  | 空               | 文本模型密钥                                                 |
+| `MODEL_BASE_URL` | 空               | 仅在 `compatible` 时填写含版本前缀的基础地址，服务会追加 `/chat/completions` |
+| `MODEL_FORMAT`   | `json_schema`    | 兼容模型还可选 `json_object`。两种均由后端检查意图           |
+| `STT_PROVIDER`   | `openai`         | 文件转写服务，也可选 `deepseek` 或 `compatible`              |
+| `STT_MODEL`      | `gpt-transcribe` | 文件转写模型                                                 |
+| `STT_API_KEY`    | 空               | 转写密钥                                                     |
+| `STT_BASE_URL`   | 空               | 仅在 `compatible` 时填写，服务会追加 `/audio/transcriptions` |
 
 **文字和手动录音在保存 `.env` 后的新请求中生效。** 旧版升级时请先退出旧进程，双击新版 **start.cmd** 后刷新网页。录音栏显示本次转写服务。如果在录音或转写期间修改配置，当前链路会停止，请重新录音或提交已回填的文字。只有本机 Node 后端读取本项目的 `.env`。不使用系统环境中的 API 密钥，不借用其他项目配置，不自动改换服务商。浏览器不接收密钥。不要分享 `.env` 或将其加入 Git。真实请求可能产生供应商费用。
 
@@ -119,7 +119,5 @@ $env:SAMPLE_TRIP='1'
 
 在另一个 PowerShell 窗口回到地图项目根目录执行 `node tools/travel.mjs`。首次实测结果见 [checks/travel.json](checks/travel.json) 和 [回放截图](output/playwright/travel.png)。上游的 markdown-it 0.2.2 声明旧的 web_core 范围，原样例的 npm ls 会提示该版本冲突，实际构建与回放通过。地图项目锁定的传递依赖 `@a2ui/markdown-it` 为 0.2.7，项目自身的 npm ls 通过。
 
-#   A 2 U I - m a p  
- #   A 2 U I - m a p  
- #   A 2 U I - m a p  
- 
+# A2UI-map
+
